@@ -1,3 +1,9 @@
+* 2015-10-05
+
+  * Martin has been shrinking Docker images https://github.com/mesos/elasticsearch/issues/165 and has managed to shave off around 200 MB by e.g. removing Java source code. Is going to spend today seeing if we can shrink it any further, and also whether we can share more FS layers between our scheduler and executor images.
+  * Phil is busy at conference.
+  * James has got stuck trying to copy files to the scheduler and Mesos master containers in system tests for auth. Frank will help with this today.
+
 * 2015-09-30
 
   * Martin and James to review https://github.com/mesos/elasticsearch/issues/327 together and merge.
