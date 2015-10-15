@@ -3,7 +3,7 @@
 * @JAuthentication is implemented but requires a system test. Therefore authentication support will be added to the MiniMesos 0.2.x branch and released as 0.2.11
 * ZK performance will be further investigated by integrating with zktraffic
 * Jar support will be pushed to 0.5.1 because this requires a few changes to MiniMesos such as custom agent images with Java 8
-* The search system test currently fails probably due to a networking issue.
+* The search system test currently fails probably due to a networking issue and will be investigated.
 
 # 2015-10-05
 
