@@ -10,7 +10,7 @@
   * Phil is busy at conference.
   * James has got stuck trying to copy files to the scheduler and Mesos master containers in system tests for auth. Frank will help with this today.
 
-* 2015-09-30
+# 2015-09-30
 
   * Martin and James to review https://github.com/mesos/elasticsearch/issues/327 together and merge.
   * Frank is working on https://github.com/ContainerSolutions/mini-mesos/issues/21 (motivated by https://github.com/mesos/elasticsearch/issues/233)
